@@ -30,7 +30,7 @@ Quick Start
 Zero-Dependency Launch (Standard Library Only)
 
 bash
-git clone https://github.com/[your-username]/gauss-circle-explorer.git
+git clone https://github.com/Reyreygit/Gaussian-Circle-Explorer-Graph/
 cd gauss-circle-explorer
 python gauss_circle_explorer.py
 Use code with caution.
